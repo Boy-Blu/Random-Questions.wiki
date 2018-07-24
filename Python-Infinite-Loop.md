@@ -1,0 +1,2 @@
+# [Python Infinite Loop](https://dmoj.ca/problem/shortest1)
+Almost everywhere on this site, we have always held infinite loops under poor regard. This is very unfair to infinite loops because they have their use too! Here, we compensate for the prejudice against them by awarding you points for creating one. However, there is a catch. You must do it as short as possible.
